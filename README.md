@@ -64,3 +64,13 @@
 3. Собрать исполняющий файл: pyinstaller --onefile dist/lab3.py
 
       ![alt text](image.png)
+
+---
+
+### ДО ОБФУСКАЦИИ было:
+
+![alt text](image-1.jpg)
+
+### ПОСЛЕ:
+
+![alt text](image-2.jpg)
